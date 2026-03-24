@@ -1,5 +1,8 @@
 # lora-garage
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 Toolkit for managing LoRA adapters: dataset prep, training configs, evaluation, and versioning.
 
 ## Features
